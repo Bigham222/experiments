@@ -1,0 +1,306 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  width: 380px;
+  margin: 0;
+  padding: 14px;
+  background: #f7f7f8;
+  color: #1f1f23;
+  overflow-x: hidden;
+}
+
+header h1 {
+  margin: 0 0 12px;
+  font-size: 16px;
+}
+
+form {
+  background: #fff;
+  border: 1px solid #e3e3e6;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 14px;
+}
+
+form label {
+  display: flex;
+  flex-direction: column;
+  font-size: 12px;
+  color: #555;
+  margin-bottom: 8px;
+  gap: 4px;
+  min-width: 0;
+}
+
+form input {
+  padding: 6px 8px;
+  font-size: 13px;
+  border: 1px solid #d0d0d4;
+  border-radius: 6px;
+  outline: none;
+  width: 100%;
+  min-width: 0;
+}
+
+form input:focus {
+  border-color: #4f46e5;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+}
+
+.row label {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  background: #4f46e5;
+  color: #fff;
+  width: 100%;
+}
+
+button:hover {
+  background: #4338ca;
+}
+
+button.secondary {
+  background: #e5e7eb;
+  color: #1f1f23;
+  width: auto;
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+button.secondary:hover {
+  background: #d1d5db;
+}
+
+button.danger {
+  background: #ef4444;
+  color: #fff;
+  width: auto;
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+button.danger:hover {
+  background: #dc2626;
+}
+
+section h2 {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #666;
+  margin: 0 0 8px;
+}
+
+#sites-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.site-item {
+  background: #fff;
+  border: 1px solid #e3e3e6;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.site-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+
+.site-name {
+  font-weight: 600;
+  font-size: 14px;
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.site-status {
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: #ecfdf5;
+  color: #047857;
+  white-space: nowrap;
+  flex-shrink: 0;
+  max-width: 100%;
+}
+
+.site-status.blocked {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.site-status.active {
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.site-meta {
+  font-size: 12px;
+  color: #555;
+  margin-bottom: 8px;
+  overflow-wrap: anywhere;
+}
+
+.site-actions {
+  display: flex;
+  gap: 6px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+
+.muted {
+  font-size: 12px;
+  color: #888;
+  text-align: center;
+  margin: 12px 0 0;
+}
+
+.error {
+  color: #b91c1c;
+  font-size: 12px;
+  margin: 6px 0 0;
+}
+
+.hint {
+  font-size: 11px;
+  color: #6b7280;
+  margin: 6px 0 8px;
+}
+
+.duration-row {
+  display: flex;
+  gap: 6px;
+  width: 100%;
+  min-width: 0;
+}
+
+.duration-row input {
+  flex: 1 1 0;
+  min-width: 0;
+  width: auto;
+}
+
+.duration-row select {
+  flex: 0 0 auto;
+  padding: 6px 6px;
+  font-size: 12px;
+  border: 1px solid #d0d0d4;
+  border-radius: 6px;
+  background: #fff;
+  outline: none;
+  max-width: 70px;
+}
+
+.duration-row select:focus {
+  border-color: #4f46e5;
+}
+
+.lock-section {
+  background: #fff;
+  border: 1px solid #e3e3e6;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+}
+
+.lock-section.locked {
+  background: #fff7ed;
+  border-color: #fed7aa;
+}
+
+.lock-section.unlocked {
+  background: #ecfdf5;
+  border-color: #a7f3d0;
+}
+
+.lock-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.lock-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.lock-body input {
+  padding: 6px 8px;
+  font-size: 13px;
+  border: 1px solid #d0d0d4;
+  border-radius: 6px;
+  outline: none;
+}
+
+.lock-body input:focus {
+  border-color: #4f46e5;
+}
+
+.lock-actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.lock-actions button {
+  flex: 1 1 auto;
+  min-width: 0;
+  width: auto;
+  white-space: nowrap;
+}
+
+.lock-body input {
+  width: 100%;
+  min-width: 0;
+}
+
+.lock-hint {
+  font-size: 11px;
+  color: #666;
+  margin: 0;
+}
+
+button[disabled] {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+button[disabled]:hover {
+  background: #e5e7eb;
+}
+
+button.danger[disabled]:hover {
+  background: #ef4444;
+}

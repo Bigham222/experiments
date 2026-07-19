@@ -1,0 +1,26 @@
+{
+  "ai": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "api_key": "YOUR_OPENAI_API_KEY_HERE"
+  },
+  "speech": {
+    "recognition_engine": "google",
+    "language": "en-US"
+  },
+  "tts": {
+    "engine": "pyttsx3",
+    "rate": 175,
+    "volume": 1.0,
+    "voice_id": null
+  },
+  "wake_words": [
+    "hey jarvis",
+    "jarvis",
+    "hey assistant"
+  ],
+  "audio": {
+    "sample_rate": 16000,
+    "channels": 1
+  }
+}

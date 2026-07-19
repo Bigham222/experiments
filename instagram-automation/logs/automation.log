@@ -1,0 +1,628 @@
+2026-07-12 13:59:01 | INFO | ============================================================
+2026-07-12 13:59:01 | INFO | Runner started (test_mode=True)
+2026-07-12 13:59:01 | INFO | Starting ffmpeg recording...
+2026-07-12 13:59:04 | INFO | Navigating to Instagram...
+2026-07-12 13:59:15 | INFO | Looking for stories...
+2026-07-12 13:59:20 | ERROR | Session error: Could not find or open any stories. Your friends may have no active stories.
+2026-07-12 13:59:20 | INFO | Stopping recording...
+2026-07-12 13:59:20 | INFO | Retrying session in 30s...
+2026-07-12 13:59:26 | INFO | Runner finished.
+2026-07-12 14:04:16 | INFO | ============================================================
+2026-07-12 14:04:16 | INFO | Runner started (test_mode=True)
+2026-07-12 14:04:16 | INFO | Starting ffmpeg recording...
+2026-07-12 14:04:20 | INFO | Navigating to Instagram...
+2026-07-12 14:04:30 | INFO | Looking for stories...
+2026-07-12 14:04:35 | ERROR | Session error: Could not find or open any stories. Your friends may have no active stories.
+2026-07-12 14:04:35 | INFO | Stopping recording...
+2026-07-12 14:04:35 | INFO | Retrying session in 30s...
+2026-07-12 14:04:38 | INFO | Runner finished.
+2026-07-12 14:07:16 | INFO | ============================================================
+2026-07-12 14:07:16 | INFO | Runner started (test_mode=True)
+2026-07-12 14:07:17 | INFO | Starting ffmpeg recording...
+2026-07-12 14:07:20 | INFO | Navigating to Instagram...
+2026-07-12 14:07:31 | INFO | Looking for stories...
+2026-07-12 14:07:35 | ERROR | Session error: Could not find or open any stories. Your friends may have no active stories.
+2026-07-12 14:07:35 | INFO | Stopping recording...
+2026-07-12 14:07:35 | INFO | Retrying session in 30s...
+2026-07-12 14:07:36 | INFO | Runner finished.
+2026-07-12 14:07:50 | INFO | ============================================================
+2026-07-12 14:07:50 | INFO | Runner started (test_mode=True)
+2026-07-12 14:07:50 | INFO | Starting ffmpeg recording...
+2026-07-12 14:07:53 | INFO | Navigating to Instagram...
+2026-07-12 14:07:57 | ERROR | Session error: Page.wait_for_timeout: Target page, context or browser has been closed
+2026-07-12 14:07:57 | INFO | Stopping recording...
+2026-07-12 14:07:57 | INFO | Retrying session in 30s...
+2026-07-12 14:08:01 | INFO | Runner finished.
+2026-07-12 14:14:45 | INFO | ============================================================
+2026-07-12 14:14:45 | INFO | Runner started (test_mode=True)
+2026-07-12 14:14:45 | INFO | Starting ffmpeg recording...
+2026-07-12 14:14:48 | INFO | Navigating to Instagram...
+2026-07-12 14:15:00 | INFO | Looking for stories...
+2026-07-12 14:15:04 | INFO | Story viewer open — advancing through stories...
+2026-07-12 14:21:24 | INFO | All stories done (returned to feed).
+2026-07-12 14:21:24 | INFO | Stopping recording...
+2026-07-12 14:21:24 | INFO | SUCCESS | stories_advanced=144 | duration=6m37s | file=2026-07-12_141445.mp4
+2026-07-12 14:21:24 | INFO | [TEST MODE] Skipping reschedule and sleep.
+2026-07-12 14:21:24 | INFO | Runner finished.
+2026-07-12 14:30:00 | INFO | ============================================================
+2026-07-12 14:30:00 | INFO | Runner started (test_mode=True)
+2026-07-12 14:30:00 | INFO | Starting ffmpeg recording...
+2026-07-12 14:30:05 | INFO | Navigating to Instagram...
+2026-07-12 14:30:18 | INFO | Looking for stories...
+2026-07-12 14:30:22 | INFO | Story viewer open — advancing through stories...
+2026-07-12 14:31:13 | INFO | All stories done (returned to feed).
+2026-07-12 14:31:14 | INFO | Stopping recording...
+2026-07-12 14:31:14 | INFO | SUCCESS | stories_advanced=18 | duration=1m10s | file=2026-07-12_143000.mp4
+2026-07-12 14:31:14 | INFO | [TEST MODE] Skipping reschedule and sleep.
+2026-07-12 14:31:14 | INFO | Runner finished.
+2026-07-12 14:34:03 | INFO | ============================================================
+2026-07-12 14:34:03 | INFO | Runner started (test_mode=True)
+2026-07-12 14:34:03 | INFO | Starting ffmpeg recording...
+2026-07-12 14:34:08 | INFO | Navigating to Instagram...
+2026-07-12 14:34:21 | INFO | Looking for stories...
+2026-07-12 14:34:25 | INFO | Story viewer open — advancing through stories...
+2026-07-12 14:34:32 | INFO | All stories done (returned to feed).
+2026-07-12 14:34:33 | INFO | Stopping recording...
+2026-07-12 14:34:33 | INFO | SUCCESS | stories_advanced=2 | duration=0m26s | file=2026-07-12_143403.mp4
+2026-07-12 14:34:33 | INFO | [TEST MODE] Skipping reschedule and sleep.
+2026-07-12 14:34:33 | INFO | Runner finished.
+2026-07-12 16:59:41 | INFO | ============================================================
+2026-07-12 16:59:41 | INFO | Runner started (test_mode=True)
+2026-07-12 16:59:42 | INFO | Starting ffmpeg recording...
+2026-07-12 16:59:43 | ERROR | ffmpeg exited immediately (code 4294967291) — recording will be missing.
+2026-07-12 16:59:46 | INFO | Navigating to Instagram...
+2026-07-12 16:59:59 | INFO | Looking for stories...
+2026-07-12 17:00:03 | INFO | Story viewer open — advancing through stories...
+2026-07-12 17:02:02 | INFO | All stories done (returned to feed).
+2026-07-12 17:02:02 | INFO | Stopping recording...
+2026-07-12 17:02:02 | INFO | SUCCESS | stories_advanced=43 | duration=2m17s | file=2026-07-12_165942.mp4
+2026-07-12 17:02:02 | INFO | [TEST MODE] Skipping reschedule and sleep.
+2026-07-12 17:02:02 | INFO | Runner finished.
+2026-07-13 08:46:07 | INFO | ============================================================
+2026-07-13 08:46:07 | INFO | Runner started (test_mode=False)
+2026-07-13 08:46:08 | INFO | Waiting for 10 min of idle time (will give up after 3.0 h)...
+2026-07-13 09:00:57 | INFO | ============================================================
+2026-07-13 09:00:57 | INFO | Runner started (test_mode=False)
+2026-07-13 09:00:57 | WARNING | Lock file exists — another instance is already running. Exiting.
+2026-07-13 09:28:01 | INFO | ============================================================
+2026-07-13 09:28:01 | INFO | Runner started (test_mode=False)
+2026-07-13 09:28:01 | INFO | Waiting for 0 min of idle time (will give up after 3.0 h)...
+2026-07-13 09:28:01 | INFO | Idle threshold reached (123s idle). Starting session.
+2026-07-13 09:28:02 | INFO | Starting ffmpeg recording...
+2026-07-13 09:28:05 | ERROR | ffmpeg exited immediately (code 4294967291) — recording will be missing.
+2026-07-13 09:28:13 | INFO | Navigating to Instagram...
+2026-07-13 09:28:26 | INFO | Looking for stories...
+2026-07-13 09:28:30 | INFO | Story viewer open — advancing through stories...
+2026-07-13 09:32:07 | INFO | All stories done (returned to feed).
+2026-07-13 09:32:08 | INFO | Stopping recording...
+2026-07-13 09:32:08 | INFO | SUCCESS | stories_advanced=82 | duration=4m1s | file=2026-07-13_092802.mp4
+2026-07-13 09:32:09 | INFO | Putting PC to sleep...
+2026-07-13 09:34:09 | INFO | Runner finished.
+2026-07-13 09:37:10 | INFO | ============================================================
+2026-07-13 09:37:10 | INFO | Runner started (test_mode=True)
+2026-07-13 09:37:10 | INFO | Starting ffmpeg recording...
+2026-07-13 09:37:11 | WARNING | ffmpeg failed with audio (code 4294967291). Retrying without audio...
+2026-07-13 09:37:12 | INFO | Recording started (video-only (Stereo Mix unavailable)).
+2026-07-13 09:37:16 | INFO | Navigating to Instagram...
+2026-07-13 09:37:28 | INFO | Looking for stories...
+2026-07-13 09:37:32 | INFO | Story viewer open — advancing through stories...
+2026-07-13 09:38:12 | INFO | All stories done (returned to feed).
+2026-07-13 09:38:14 | INFO | Stopping recording...
+2026-07-13 09:38:15 | INFO | SUCCESS | stories_advanced=14 | duration=1m0s | file=2026-07-13_093710.mp4
+2026-07-13 09:38:15 | INFO | [TEST MODE] Skipping reschedule and sleep.
+2026-07-13 09:38:15 | INFO | Runner finished.
+2026-07-13 09:41:45 | INFO | ============================================================
+2026-07-13 09:41:45 | INFO | Runner started (test_mode=True)
+2026-07-13 09:41:45 | INFO | Starting ffmpeg recording...
+2026-07-13 09:41:46 | INFO | Recording started (video + Stereo Mix audio).
+2026-07-13 09:41:50 | INFO | Navigating to Instagram...
+2026-07-13 09:42:03 | INFO | Looking for stories...
+2026-07-13 09:42:07 | INFO | Story viewer open — advancing through stories...
+2026-07-13 09:42:42 | INFO | All stories done (returned to feed).
+2026-07-13 09:42:42 | INFO | Stopping recording...
+2026-07-13 09:42:43 | INFO | SUCCESS | stories_advanced=11 | duration=0m54s | file=2026-07-13_094145.mp4
+2026-07-13 09:42:43 | INFO | [TEST MODE] Skipping reschedule and sleep.
+2026-07-13 09:42:43 | INFO | Runner finished.
+2026-07-13 09:45:24 | INFO | ============================================================
+2026-07-13 09:45:24 | INFO | Runner started (test_mode=True)
+2026-07-13 09:45:25 | INFO | Starting ffmpeg recording...
+2026-07-13 09:45:26 | INFO | Recording started (video + Stereo Mix audio).
+2026-07-13 09:45:29 | INFO | Navigating to Instagram...
+2026-07-13 09:45:42 | INFO | Looking for stories...
+2026-07-13 09:45:46 | INFO | Story viewer open — advancing through stories...
+2026-07-13 09:46:32 | INFO | All stories done (returned to feed).
+2026-07-13 09:46:33 | INFO | Stopping recording...
+2026-07-13 09:46:34 | INFO | SUCCESS | stories_advanced=16 | duration=1m5s | file=2026-07-13_094525.mp4
+2026-07-13 09:46:34 | INFO | [TEST MODE] Skipping reschedule and sleep.
+2026-07-13 09:46:34 | INFO | Runner finished.
+2026-07-13 09:54:37 | INFO | ============================================================
+2026-07-13 09:54:37 | INFO | Runner started (test_mode=True)
+2026-07-13 09:54:37 | INFO | Starting ffmpeg recording...
+2026-07-13 09:54:38 | INFO | Recording started (video + Stereo Mix audio).
+2026-07-13 09:54:42 | INFO | Navigating to Instagram...
+2026-07-13 09:54:55 | INFO | Looking for stories...
+2026-07-13 09:54:59 | INFO | Story viewer open — advancing through stories...
+2026-07-13 09:55:27 | INFO | All stories done (returned to feed).
+2026-07-13 09:55:27 | INFO | Stopping recording...
+2026-07-13 09:55:28 | INFO | SUCCESS | stories_advanced=9 | duration=0m46s | file=2026-07-13_095437.mp4
+2026-07-13 09:55:28 | INFO | [TEST MODE] Skipping reschedule and sleep.
+2026-07-13 09:55:28 | INFO | Runner finished.
+2026-07-13 10:20:57 | INFO | ============================================================
+2026-07-13 10:20:57 | INFO | Runner started (test_mode=True)
+2026-07-13 10:20:59 | INFO | Navigating to Instagram...
+2026-07-13 10:21:11 | INFO | Looking for stories...
+2026-07-13 10:21:16 | INFO | Story viewer open — advancing through stories...
+2026-07-13 10:21:36 | INFO | All stories done (returned to feed).
+2026-07-13 10:21:37 | INFO | Video saved: 2026-07-13_102057.mp4
+2026-07-13 10:21:37 | INFO | SUCCESS | stories_advanced=6 | duration=0m39s | file=2026-07-13_102057.mp4
+2026-07-13 10:21:37 | INFO | [TEST MODE] Skipping reschedule and sleep.
+2026-07-13 10:21:37 | INFO | Runner finished.
+2026-07-13 10:21:37 | ERROR | Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+Traceback (most recent call last):
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-07-13 10:21:37 | ERROR | Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+Traceback (most recent call last):
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-07-13 10:21:37 | ERROR | Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+Traceback (most recent call last):
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-07-13 10:21:37 | ERROR | Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+Traceback (most recent call last):
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-07-13 10:21:37 | ERROR | Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+Traceback (most recent call last):
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-07-13 10:21:37 | ERROR | Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+Traceback (most recent call last):
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-07-13 10:30:44 | INFO | ============================================================
+2026-07-13 10:30:44 | INFO | Runner started (test_mode=False)
+2026-07-13 10:30:44 | WARNING | No internet. Retrying in 30s... (1/4)
+2026-07-13 10:36:15 | INFO | Waiting for 0 min of idle time (will give up after 3.0 h)...
+2026-07-13 10:36:15 | INFO | Idle threshold reached (0s idle). Starting session.
+2026-07-13 10:36:18 | INFO | Navigating to Instagram...
+2026-07-13 10:36:30 | INFO | Looking for stories...
+2026-07-13 10:36:34 | INFO | Story viewer open — advancing through stories...
+2026-07-13 10:37:07 | INFO | All stories done (returned to feed).
+2026-07-13 10:37:09 | INFO | Video saved: 2026-07-13_103615.mp4
+2026-07-13 10:37:09 | INFO | SUCCESS | stories_advanced=12 | duration=0m53s | file=2026-07-13_103615.mp4
+2026-07-13 10:37:09 | INFO | User is active — skipping sleep so laptop stays awake.
+2026-07-13 10:37:09 | INFO | Runner finished.
+2026-07-13 10:37:09 | ERROR | Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+Traceback (most recent call last):
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-07-13 10:37:09 | ERROR | Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+Traceback (most recent call last):
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-07-13 10:37:09 | ERROR | Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+Traceback (most recent call last):
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-07-13 10:41:59 | INFO | ============================================================
+2026-07-13 10:41:59 | INFO | Runner started (test_mode=True)
+2026-07-13 10:42:03 | INFO | Navigating to Instagram...
+2026-07-13 10:42:18 | INFO | Looking for stories...
+2026-07-13 10:42:23 | INFO | Story viewer open — advancing through stories...
+2026-07-13 10:42:27 | INFO | All stories done (returned to feed).
+2026-07-13 10:42:28 | INFO | Video saved: 2026-07-13_104159.mp4
+2026-07-13 10:42:28 | INFO | SUCCESS | stories_advanced=2 | duration=0m28s | file=2026-07-13_104159.mp4
+2026-07-13 10:42:28 | INFO | [TEST MODE] Skipping reschedule and sleep.
+2026-07-13 10:42:28 | INFO | Runner finished.
+2026-07-13 10:42:28 | ERROR | Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+Traceback (most recent call last):
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-07-13 10:42:28 | ERROR | Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+Traceback (most recent call last):
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-07-13 11:10:01 | INFO | ============================================================
+2026-07-13 11:10:01 | INFO | Runner started (test_mode=False)
+2026-07-13 11:10:01 | INFO | Waiting for 0 min of idle time (will give up after 3.0 h)...
+2026-07-13 11:10:01 | INFO | Idle threshold reached (309s idle). Starting session.
+2026-07-13 11:10:02 | INFO | Navigating to Instagram...
+2026-07-13 11:10:17 | INFO | Looking for stories...
+2026-07-13 11:10:22 | INFO | Story viewer open — advancing through stories...
+2026-07-13 11:10:34 | INFO | All stories done (returned to feed).
+2026-07-13 11:10:34 | INFO | Video saved: 2026-07-13_111001.mp4
+2026-07-13 11:10:34 | INFO | SUCCESS | stories_advanced=4 | duration=0m32s | file=2026-07-13_111001.mp4
+2026-07-13 11:10:34 | INFO | Putting PC to sleep...
+2026-07-13 11:20:25 | INFO | Runner finished.
+2026-07-13 11:24:02 | INFO | ============================================================
+2026-07-13 11:24:02 | INFO | Runner started (test_mode=True)
+2026-07-13 11:24:06 | INFO | Navigating to Instagram...
+2026-07-13 11:24:21 | INFO | Looking for stories...
+2026-07-13 11:24:25 | INFO | Story viewer open — advancing through stories...
+2026-07-13 11:24:35 | INFO | All stories done (returned to feed).
+2026-07-13 11:24:36 | WARNING | Audio merge failed — keeping video-only file.
+2026-07-13 11:24:36 | INFO | SUCCESS | stories_advanced=3 | duration=0m31s | file=2026-07-13_112402.mp4
+2026-07-13 11:24:36 | INFO | [TEST MODE] Skipping reschedule and sleep.
+2026-07-13 11:24:36 | INFO | Runner finished.
+2026-07-13 11:27:48 | INFO | ============================================================
+2026-07-13 11:27:48 | INFO | Runner started (test_mode=True)
+2026-07-13 11:27:49 | INFO | Navigating to Instagram...
+2026-07-13 11:28:01 | INFO | Looking for stories...
+2026-07-13 11:28:05 | INFO | Story viewer open — advancing through stories...
+2026-07-13 11:29:33 | INFO | All stories done (returned to feed).
+2026-07-13 11:29:36 | INFO | Video + audio saved: 2026-07-13_112748.mp4
+2026-07-13 11:29:36 | INFO | SUCCESS | stories_advanced=28 | duration=1m44s | file=2026-07-13_112748.mp4
+2026-07-13 11:29:36 | INFO | [TEST MODE] Skipping reschedule and sleep.
+2026-07-13 11:29:36 | INFO | Runner finished.
+2026-07-13 11:38:30 | INFO | ============================================================
+2026-07-13 11:38:30 | INFO | Runner started (test_mode=True)
+2026-07-13 11:38:32 | INFO | Navigating to Instagram...
+2026-07-13 11:38:44 | INFO | Looking for stories...
+2026-07-13 11:38:49 | INFO | Story viewer open — advancing through stories...
+2026-07-13 11:39:52 | INFO | All stories done (returned to feed).
+2026-07-13 11:39:56 | INFO | Video + audio saved: 2026-07-13_113830.mp4
+2026-07-13 11:39:56 | INFO | SUCCESS | stories_advanced=25 | duration=1m22s | file=2026-07-13_113830.mp4
+2026-07-13 11:39:56 | INFO | [TEST MODE] Skipping reschedule and sleep.
+2026-07-13 11:39:56 | INFO | Runner finished.
+2026-07-13 11:39:56 | ERROR | Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+Traceback (most recent call last):
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-07-13 11:50:02 | INFO | ============================================================
+2026-07-13 11:50:02 | INFO | Runner started (test_mode=False)
+2026-07-13 11:50:02 | INFO | Waiting for 0 min of idle time (will give up after 3.0 h)...
+2026-07-13 11:50:02 | INFO | Idle threshold reached (199s idle). Starting session.
+2026-07-13 11:50:11 | INFO | Navigating to Instagram...
+2026-07-13 11:50:24 | INFO | Looking for stories...
+2026-07-13 11:50:28 | INFO | Story viewer open — watching stories at natural speed...
+2026-07-13 11:50:33 | INFO | All stories done (returned to feed).
+2026-07-13 11:50:36 | INFO | Video + audio saved: 2026-07-13_115002.mp4
+2026-07-13 11:50:36 | INFO | SUCCESS | stories_advanced=0 | duration=0m31s | file=2026-07-13_115002.mp4
+2026-07-13 11:50:37 | INFO | Putting PC to sleep...
+2026-07-13 11:57:45 | INFO | Runner finished.
+2026-07-13 12:01:01 | INFO | ============================================================
+2026-07-13 12:01:01 | INFO | Runner started (test_mode=False)
+2026-07-13 12:01:01 | INFO | Waiting for 0 min of idle time (will give up after 3.0 h)...
+2026-07-13 12:01:01 | INFO | Idle threshold reached (102s idle). Starting session.
+2026-07-13 12:01:04 | INFO | Navigating to Instagram...
+2026-07-13 12:01:16 | INFO | Looking for stories...
+2026-07-13 12:01:21 | INFO | Story viewer open — watching stories at natural speed...
+2026-07-13 12:02:06 | INFO | All stories done (returned to feed).
+2026-07-13 12:02:10 | INFO | Video + audio saved: 2026-07-13_120101.mp4
+2026-07-13 12:02:10 | INFO | SUCCESS | stories_advanced=33 | duration=1m6s | file=2026-07-13_120101.mp4
+2026-07-13 12:02:11 | INFO | User is active — skipping sleep so laptop stays awake.
+2026-07-13 12:02:11 | INFO | Runner finished.
+2026-07-13 12:02:11 | ERROR | Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+Traceback (most recent call last):
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-07-13 12:02:11 | ERROR | Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+Traceback (most recent call last):
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-07-13 12:02:11 | ERROR | Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+Traceback (most recent call last):
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 561, in wrap_api_call
+    return await cb()
+           ^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 120, in _inner_send
+    callback = self._connection._send_message_to_server(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python312\Lib\site-packages\playwright\_impl\_connection.py", line 358, in _send_message_to_server
+    raise self._closed_error
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-07-14 20:25:52 | INFO | ============================================================
+2026-07-14 20:25:52 | INFO | Runner started (test_mode=False)
+2026-07-14 20:25:52 | INFO | Waiting for 0 min of idle time (will give up after 3.0 h)...
+2026-07-14 20:25:52 | INFO | Idle threshold reached (7716s idle). Starting session.
+2026-07-14 20:26:20 | INFO | Navigating to Instagram...
+2026-07-14 20:26:32 | INFO | Looking for stories...
+2026-07-14 20:26:37 | INFO | Story viewer open — watching stories at natural speed...
+2026-07-14 20:26:46 | INFO | All stories done (returned to feed).
+2026-07-14 20:26:50 | INFO | Video + audio saved: 2026-07-14_202552.mp4
+2026-07-14 20:26:51 | INFO | SUCCESS | stories_advanced=1 | duration=0m52s | file=2026-07-14_202552.mp4
+2026-07-14 20:26:51 | INFO | Putting PC to sleep...
+2026-07-14 20:29:13 | INFO | Runner finished.
+2026-07-15 08:57:25 | INFO | ============================================================
+2026-07-15 08:57:25 | INFO | Runner started (test_mode=False)
+2026-07-15 08:57:25 | INFO | Waiting for 0 min of idle time (will give up after 3.0 h)...
+2026-07-15 08:57:25 | INFO | Idle threshold reached (12581s idle). Starting session.
+2026-07-15 08:57:40 | INFO | Navigating to Instagram...
+2026-07-15 08:57:56 | INFO | Looking for stories...
+2026-07-15 08:58:01 | INFO | Story viewer open — watching stories at natural speed...
+2026-07-15 09:02:03 | ERROR | Session error: Page.wait_for_timeout: Page crashed
+2026-07-15 09:02:10 | INFO | ============================================================
+2026-07-15 09:02:10 | INFO | Runner started (test_mode=False)
+2026-07-15 09:02:10 | WARNING | Lock file exists — another instance is already running. Exiting.
+2026-07-15 09:02:29 | INFO | ============================================================
+2026-07-15 09:02:29 | INFO | Runner started (test_mode=False)
+2026-07-15 09:02:29 | WARNING | Lock file exists — another instance is already running. Exiting.
+2026-07-15 09:04:19 | INFO | ============================================================
+2026-07-15 09:04:19 | INFO | Runner started (test_mode=False)
+2026-07-15 09:04:19 | INFO | Waiting for 0 min of idle time (will give up after 3.0 h)...
+2026-07-15 09:04:19 | INFO | Idle threshold reached (12995s idle). Starting session.
+2026-07-15 09:04:31 | INFO | Navigating to Instagram...
+2026-07-15 09:04:44 | INFO | Looking for stories...
+2026-07-15 09:04:48 | INFO | Story viewer open — watching stories at natural speed...
+2026-07-15 09:05:04 | INFO | All stories done (returned to feed).
+2026-07-15 09:05:05 | INFO | Video + audio saved: 2026-07-15_090419.mp4
+2026-07-15 09:05:05 | INFO | SUCCESS | stories_advanced=0 | duration=0m42s | file=2026-07-15_090419.mp4
+2026-07-15 09:05:05 | INFO | Putting PC to sleep...
+2026-07-15 09:06:09 | INFO | Runner finished.
+2026-07-15 18:29:17 | INFO | ============================================================
+2026-07-15 18:29:17 | INFO | Runner started (test_mode=False)
+2026-07-15 18:29:17 | INFO | Waiting for 0 min of idle time (will give up after 3.0 h)...
+2026-07-15 18:29:17 | INFO | Idle threshold reached (46893s idle). Starting session.
+2026-07-15 18:29:29 | INFO | Navigating to Instagram...
+2026-07-15 18:29:45 | INFO | Looking for stories...
+2026-07-15 18:29:50 | INFO | Story viewer open — watching stories at natural speed...
+2026-07-15 18:42:29 | INFO | Video + audio saved: 2026-07-15_182920.mp4
+2026-07-15 18:42:29 | INFO | SUCCESS | stories_advanced=4 | duration=12m2s | file=2026-07-15_182920.mp4
+2026-07-15 18:42:29 | INFO | Putting PC to sleep...
+2026-07-15 18:43:28 | INFO | Runner finished.
+2026-07-15 19:36:46 | INFO | ============================================================
+2026-07-15 19:36:46 | INFO | Runner started (test_mode=False)
+2026-07-15 19:36:46 | INFO | Waiting for 0 min of idle time (will give up after 3.0 h)...
+2026-07-15 19:36:46 | INFO | Idle threshold reached (50942s idle). Starting session.
+2026-07-15 19:36:56 | INFO | Navigating to Instagram...
+2026-07-15 19:37:11 | INFO | Looking for stories...
+2026-07-15 19:37:16 | INFO | Story viewer open — watching stories at natural speed...
+2026-07-15 19:49:58 | INFO | Video + audio saved: 2026-07-15_193646.mp4
+2026-07-15 19:49:58 | INFO | SUCCESS | stories_advanced=19 | duration=12m4s | file=2026-07-15_193646.mp4
+2026-07-15 19:49:58 | INFO | Putting PC to sleep...
+2026-07-15 19:50:56 | INFO | Runner finished.
+2026-07-15 20:01:52 | INFO | ============================================================
+2026-07-15 20:01:52 | INFO | Runner started (test_mode=True)
+2026-07-15 20:01:55 | INFO | Navigating to Instagram...
+2026-07-15 20:02:10 | INFO | Looking for stories...
+2026-07-15 20:02:14 | INFO | Story viewer open — watching stories at natural speed...
+2026-07-15 20:02:28 | INFO | All stories done (returned to feed).
+2026-07-15 20:02:31 | INFO | Video + audio saved: 2026-07-15_200152.mp4
+2026-07-15 20:02:31 | INFO | SUCCESS | stories_advanced=2 | duration=0m35s | file=2026-07-15_200152.mp4
+2026-07-15 20:02:31 | INFO | [TEST MODE] Done.
+2026-07-15 20:02:31 | INFO | Runner finished.
+2026-07-15 20:18:03 | INFO | ============================================================
+2026-07-15 20:18:03 | INFO | Runner started (test_mode=False)
+2026-07-15 20:18:04 | INFO | Waiting for 0 min of idle time (will give up after 3.0 h)...
+2026-07-15 20:18:04 | INFO | Idle threshold reached (700s idle). Starting session.
+2026-07-15 20:18:15 | INFO | Navigating to Instagram...
+2026-07-15 20:18:30 | INFO | Looking for stories...
+2026-07-15 20:18:34 | INFO | Story viewer open — watching stories at natural speed...
+2026-07-15 20:30:19 | INFO | Video + audio saved: 2026-07-15_201804.mp4
+2026-07-15 20:30:19 | INFO | SUCCESS | stories_advanced=34 | duration=12m0s | file=2026-07-15_201804.mp4
+2026-07-15 20:30:19 | INFO | Runner finished.

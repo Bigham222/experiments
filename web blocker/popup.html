@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Site Limiter</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <h1>Site Limiter</h1>
+  </header>
+
+  <section id="lock-section" class="lock-section"></section>
+
+  <form id="add-form">
+    <label>
+      Website
+      <input type="text" id="hostname" placeholder="e.g. youtube.com" required />
+    </label>
+    <div class="row">
+      <label>
+        Max opens
+        <input type="number" id="max-opens" min="1" value="3" required />
+      </label>
+      <label>
+        Within
+        <div class="duration-row">
+          <input type="number" id="duration" min="1" value="24" required />
+          <select id="duration-unit">
+            <option value="minutes">min</option>
+            <option value="hours">hr</option>
+            <option value="days">day</option>
+            <option value="weeks">wk</option>
+          </select>
+        </div>
+      </label>
+    </div>
+    <p class="hint">e.g. 3 opens within 24 hours. After the 3rd open the site is blocked until an open rolls out of the window.</p>
+    <button type="submit">Add site</button>
+    <p id="form-error" class="error" hidden></p>
+  </form>
+
+  <section>
+    <h2>Tracked sites</h2>
+    <ul id="sites-list"></ul>
+    <p id="empty-msg" class="muted" hidden>No sites tracked yet.</p>
+  </section>
+
+  <script src="popup.js"></script>
+</body>
+</html>

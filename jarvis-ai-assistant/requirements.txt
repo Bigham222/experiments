@@ -1,0 +1,22 @@
+# Audio Processing
+pyaudio==0.2.14
+sounddevice==0.4.6
+numpy==1.24.3
+
+# Speech Recognition
+SpeechRecognition==3.10.0
+whisper==1.1.10
+
+# Text-to-Speech
+pyttsx3==2.90
+gtts==2.4.0
+
+# AI/LLM Integration
+openai==1.12.0
+anthropic==0.18.1
+
+# Utilities
+python-dotenv==1.0.1
+pyyaml==6.0.1
+requests==2.31.0
+colorama==0.4.6

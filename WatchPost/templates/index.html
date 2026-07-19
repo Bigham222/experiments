@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container">
+    <div class="row justify-content-center mt-5">
+        <div class="col-lg-8 text-center">
+            <h1 class="display-3 mb-4">
+                <i class="bi bi-binoculars-fill text-primary"></i> WatchPost
+            </h1>
+            <p class="lead mb-4">
+                Never miss important news events. Create custom alerts and get notified instantly when your events appear in the news.
+            </p>
+            
+            <div class="row mt-5 mb-5">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <i class="bi bi-pencil-square text-primary" style="font-size: 3rem;"></i>
+                            <h5 class="card-title mt-3">Create Events</h5>
+                            <p class="card-text">Define events you want to track, like "Mars mission landing" or "new AI breakthrough"</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <i class="bi bi-search text-primary" style="font-size: 3rem;"></i>
+                            <h5 class="card-title mt-3">We Monitor</h5>
+                            <p class="card-text">Our system continuously scans news sources for matches to your events</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <i class="bi bi-envelope-fill text-primary" style="font-size: 3rem;"></i>
+                            <h5 class="card-title mt-3">Get Notified</h5>
+                            <p class="card-text">Receive instant email alerts when your events are detected in the news</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-5">
+                <a href="{{ url_for('register') }}" class="btn btn-primary btn-lg me-3">
+                    Get Started
+                </a>
+                <a href="{{ url_for('login') }}" class="btn btn-outline-primary btn-lg">
+                    Login
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="row justify-content-center mt-5 pt-5">
+        <div class="col-lg-8">
+            <div class="alert alert-info">
+                <h5><i class="bi bi-lightbulb-fill"></i> Example Events</h5>
+                <ul class="mb-0">
+                    <li>Alien invasion or UFO disclosure</li>
+                    <li>Bitcoin reaches $100,000</li>
+                    <li>SpaceX launches Starship to Mars</li>
+                    <li>New COVID-19 variant discovered</li>
+                    <li>Major earthquake in California</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

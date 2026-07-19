@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spanish to English Translator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎤 Spanish → English Voice Translator</h1>
+        <p class="subtitle">Speak in Spanish, hear in English</p>
+        
+        <div class="translator-wrapper">
+            <div class="input-section">
+                <div class="section-header">
+                    <h2>Spanish (Heard)</h2>
+                </div>
+                <div id="spanish-text" class="text-display">Click microphone to start...</div>
+            </div>
+            
+            <div class="divider">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+            </div>
+            
+            <div class="output-section">
+                <div class="section-header">
+                    <h2>English (Spoken)</h2>
+                    <div class="status" id="status">Ready</div>
+                </div>
+                <div id="english-text" class="text-display">Translation will appear here...</div>
+            </div>
+        </div>
+        
+        <div class="info-bar">
+            <span id="latency" class="latency">Latency: --</span>
+            <div class="controls">
+                <button id="mic-btn" class="btn mic-btn" title="Start listening">🎤 Start</button>
+                <button id="stop-btn" class="btn stop-btn" disabled title="Stop listening">⏹️ Stop</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

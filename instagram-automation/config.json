@@ -1,0 +1,11 @@
+{
+"idle_threshold_minutes": 0,
+  "max_postpone_hours": 3,
+  "run_window_start_hour": 1,
+  "run_window_end_hour": 5,
+  "story_delay_min_seconds": 1.5,
+  "story_delay_max_seconds": 4.0,
+  "max_record_minutes": 12,
+  "recordings_dir": "recordings",
+  "log_file": "logs/automation.log"
+}
