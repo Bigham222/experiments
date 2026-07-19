@@ -1,0 +1,4 @@
+/* Hide story cards flagged as political by the content script. */
+[data-gnnp-hidden] {
+  display: none !important;
+}

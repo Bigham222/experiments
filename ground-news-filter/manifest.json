@@ -1,0 +1,14 @@
+{
+    "manifest_version": 3,
+    "name": "Ground News Political Headline Filter",
+    "version": "1.0",
+    "description": "Removes political headlines from Ground News.",
+    "permissions": ["activeTab", "scripting"],
+    "host_permissions": ["*://*.ground.news/*"],
+    "content_scripts": [
+        {
+            "matches": ["*://*.ground.news/*"],
+            "js": ["content.js"]
+        }
+    ]
+}
